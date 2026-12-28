@@ -23,6 +23,10 @@ const reservedPx = Math.min(rows.length * 46 + 110, 2200);
                   focus-visible:outline focus-visible:outline-2
                   focus-visible:outline-brand-primary focus-visible:outline-offset-2" />
   </div>
+  {/* On a narrow window the table scrolls inside this box, not the whole page
+      (WCAG 1.4.10). It takes the focus so that a keyboard can scroll it. */}
+  <div class="overflow-x-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-primary"
+       tabindex="0" role="group" aria-label={`${ariaLabel}: scrolls sideways on a narrow screen`}>
   <table class="w-full border-collapse" aria-label={ariaLabel}>
     <thead class="border-b border-brand-muted/40">
       <tr>
@@ -73,6 +77,7 @@ const reservedPx = Math.min(rows.length * 46 + 110, 2200);
       </template>
     </tbody>
   </table>
+  </div>
   <p x-show="filtered.length === 0"
      class="text-center py-8 italic"
      style="display: none">No results.</p>

@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.1] - 2026-12-28 — Lists and app cards fit a narrow window
+
+- In a 320-pixel window (a small phone, or 400% zoom), the tables of resources
+  and other lists made the page 377 pixels wide. They now scroll inside their
+  own box, with the keyboard too (WCAG 1.4.10).
+- The cards on `/apps` were 363 pixels wide there. They now fit.
+
 ## [Unreleased] — every CMS-backed route live-refreshes; publish/nightly rebuild backstop
 
 Reported: `/about/staff` and `/about/oversight` did not show a new Oversight
