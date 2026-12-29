@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.2] - 2026-12-29 — Keyboard focus shows on the home page's article cards
+
+- The outline that shows keyboard focus on the home page's article cards was
+  drawn, but the card cut it off, so nothing was seen (WCAG 2.4.7). The card no
+  longer hides what is drawn around the link.
+
 ## [2.5.1] - 2026-12-28 — Lists and app cards fit a narrow window
 
 - In a 320-pixel window (a small phone, or 400% zoom), the tables of resources
