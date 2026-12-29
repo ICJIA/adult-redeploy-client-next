@@ -148,10 +148,10 @@ const pageCount = Math.max(1, Math.ceil(total / PER_PAGE));
       <ul class="mt-6 space-y-4">
         {cards.map((a, i) => (
           <li x-show={`visible(${i})`}
-              class="border border-brand-muted/40 rounded bg-surface overflow-hidden">
+              class="border border-brand-muted/40 rounded bg-surface">
             <a href={a.url}
                target="_blank" rel="noopener"
-               class="block hover:shadow-elev1 transition
+               class="block rounded hover:shadow-elev1 transition
                       focus-visible:outline focus-visible:outline-2
                       focus-visible:outline-brand-primary focus-visible:outline-offset-2">
               {a.splash && (
@@ -163,7 +163,7 @@ const pageCount = Math.max(1, Math.ceil(total / PER_PAGE));
                      alt=""
                      loading="lazy"
                      decoding="async"
-                     class="w-full h-40 object-cover" />
+                     class="w-full h-40 object-cover rounded-t" />
               )}
               <div class="p-4">
                 <h3 class="font-heading font-bold text-lg text-brand-primary leading-tight">
