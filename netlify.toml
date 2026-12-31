@@ -55,6 +55,12 @@
   to   = "/adultredeploy"
   status = 301
 
+# The same on the raw *.netlify.app host, where the address still has the prefix.
+[[redirects]]
+  from = "/adultredeploy/home/home"
+  to   = "/adultredeploy"
+  status = 301
+
 # /sitemap.xml is the conventional path crawlers/Search Console use. @astrojs/sitemap
 # regenerates the sitemap EVERY build, emitting an INDEX (sitemap-index.xml) plus the
 # actual URL list in sitemap-0.xml. Point the conventional /sitemap.xml at the URL
