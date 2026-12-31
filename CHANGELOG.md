@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.3] - 2026-12-31 — One home page
+
+- The text of the home page was also a page of its own, `/home/home`, with the
+  same title, so search engines were told of two home pages. Its address now
+  goes to the home page, and it is no longer in the sitemap or the search.
+
 ## [2.5.2] - 2026-12-29 — Keyboard focus shows on the home page's article cards
 
 - The outline that shows keyboard focus on the home page's article cards was
