@@ -11,6 +11,9 @@ export async function getStaticPaths() {
   const pages = await getCollection('pages');
   return pages
     .filter((p) => p.data.section?.slug)
+    // home/home holds the text of the home page, which shows it itself: a page of its
+    // own would be a second home page. Its old address goes there (netlify.toml).
+    .filter((p) => !(p.data.section!.slug === 'home' && p.data.slug === 'home'))
     .map((p) => ({
       params: {
         section: p.data.section!.slug,

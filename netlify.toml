@@ -49,6 +49,12 @@
   to   = "/adultredeploy/approach/performance-measurement"
   status = 301
 
+# The home page's text had a page of its own as well (v2.5.3).
+[[redirects]]
+  from = "/home/home"
+  to   = "/adultredeploy"
+  status = 301
+
 # /sitemap.xml is the conventional path crawlers/Search Console use. @astrojs/sitemap
 # regenerates the sitemap EVERY build, emitting an INDEX (sitemap-index.xml) plus the
 # actual URL list in sitemap-0.xml. Point the conventional /sitemap.xml at the URL
