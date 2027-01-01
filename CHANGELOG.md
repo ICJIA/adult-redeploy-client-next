@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.5.4] - 2027-01-01 — The Research Hub is asked on the new server
+
+- The Research Hub moved from Strapi 3 to Strapi 5. The build asks the new way, at the new
+  server's own address, and gets the same items as before.
+
 ## [2.5.3] - 2026-12-31 — One home page
 
 - The text of the home page was also a page of its own, `/home/home`, with the
