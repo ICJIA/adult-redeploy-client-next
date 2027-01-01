@@ -85,13 +85,13 @@ async function main() {
   }
 
   // Pull apps + recent articles from researchhub (separate Strapi instance).
-  const RH = 'https://researchhub.icjia-api.cloud/graphql';
+  const RH = 'https://researchhub5.icjia-api.cloud/graphql';
   const RH_QUERY = `{
-    apps(sort: "date:desc", where: { status: "published" }) {
-      slug title status date description image url contributors
+    apps(sort: "date:desc", pagination: { limit: 100 }, filters: { itemStatus: { eq: "published" } }) {
+      slug title status: itemStatus date description image url contributors
     }
-    articles(sort: "date:desc", limit: 100, where: { status: "published" }) {
-      slug title status date abstract thumbnail splash authors
+    articles(sort: "date:desc", pagination: { limit: 100 }, filters: { itemStatus: { eq: "published" } }) {
+      slug title status: itemStatus date abstract thumbnail splash authors
     }
   }`;
   try {
